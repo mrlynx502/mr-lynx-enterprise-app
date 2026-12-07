@@ -1,0 +1,32 @@
+MR LYNX COMPUTER CONSULTANT ENTERPRISE - WINDOWS APK GUIDE
+
+1. On your Windows PC, install Node.js LTS from https://nodejs.org/ .
+   During installation, keep the default options. Restart the terminal (or PC) afterward.
+
+2. Download and extract mr-lynx-enterprise-install-ready.zip.
+
+3. Open the extracted mr-lynx-enterprise folder.
+
+4. Double-click build-android-windows.bat.
+   Alternatively, open Command Prompt in this folder and run:
+       build-android-windows.bat
+
+5. When prompted, sign in to an Expo account. Create one at https://expo.dev/ if needed.
+
+6. The script installs dependencies and starts an Android preview build in Expo's cloud.
+   Keep the internet connection active. The first build may take several minutes.
+
+7. When Expo displays the build page/link, open it and download the .apk file.
+
+8. Send the APK to your Android phone (USB, Google Drive, or another trusted transfer method).
+   Open the APK on the phone. If Android blocks the installation, allow this file manager/browser
+   to install unknown apps, then retry. Only install APKs you built and trust.
+
+NOTES
+- This script builds an Android APK; it does not create an iPhone install file.
+- The iPhone build requires Apple signing and distribution setup.
+- Keep the project folder intact; do not run the script from inside the ZIP preview.
+- If an error appears, copy the complete error text and share it for troubleshooting.
+- The current app is a local-first MVP. Data is stored on the device; it is not yet a secure,
+  shared multi-user business management system. Do not use it for sensitive customer records
+  until secure accounts, hosted database, backups, and access controls are implemented.
